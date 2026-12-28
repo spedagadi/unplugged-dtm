@@ -7,8 +7,8 @@ The two CSV files are **release assets** (too large for the git repository):
 
 | File | Rows | Size | SHA-256 |
 |---|---|---|---|
-| `train_dataset.csv` | 110,765 | 797,381,165 bytes | `CF060B19552FFFCEDD58B8BDC143B9973CBAF08A06F42076F1F9F005117BF5A4` |
-| `val_dataset.csv` | 36,078 | 259,123,503 bytes | `4992F39BCCF6E2595289477471092E50D7085DE7F88DAA9235696A9DBBF011E5` |
+| `train_dataset.csv` | 110,765 | 789,597,577 bytes | `546A9EDE12462F2F5D2D873A43D0D08C0F99333F541AD224E874C2419C056D57` |
+| `val_dataset.csv` | 36,078 | 256,518,192 bytes | `AB76DCB7A5FFFB307E5E649B42256C24C8C101106215FABD018DDFCE7443FB7E` |
 
 Download:
 
@@ -19,6 +19,8 @@ Download:
 
 - **Identity and timing:** `title_key`, `episode`, `scene_id`, `start_frame`,
   `end_frame`, `n_frames`, `rep_frame`, `pts_time`, `split`, `cell`.
+  Titles and episodes are anonymized: `title_key` is `title_01`…`title_24`,
+  and `episode` is `title_XX_epYY` (same mapping across train and val).
 - **Targets and Dolby Vision metadata:** `shadow_dev`, `midtone_dev`,
   `highlight_dev`; `l1_min_pq`, `l1_max_pq`, `l1_avg_pq`; the reshaping
   polynomial (`poly_*`, `seg0_*`…`seg7_*`) and libplacebo spline columns

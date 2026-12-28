@@ -52,12 +52,13 @@ prints PASS/FAIL per head and a total failure count.
 
 The corpus is 24 Dolby Vision series, 146,843 scene rows: 110,765 training rows
 and 36,078 validation rows, 441 columns per row. The two CSVs are published as
-release assets:
+release assets. Titles and episodes are anonymized (`title_01`…`title_24`, and
+per-title episode ids):
 
 | File | Size | SHA-256 | Download |
 |---|---|---|---|
-| `train_dataset.csv` | 797,381,165 bytes | `CF060B19552FFFCEDD58B8BDC143B9973CBAF08A06F42076F1F9F005117BF5A4` | https://github.com/spedagadi/unplugged-dtm/releases/download/v1.0/train_dataset.csv |
-| `val_dataset.csv` | 259,123,503 bytes | `4992F39BCCF6E2595289477471092E50D7085DE7F88DAA9235696A9DBBF011E5` | https://github.com/spedagadi/unplugged-dtm/releases/download/v1.0/val_dataset.csv |
+| `train_dataset.csv` | 789,597,577 bytes | `546A9EDE12462F2F5D2D873A43D0D08C0F99333F541AD224E874C2419C056D57` | https://github.com/spedagadi/unplugged-dtm/releases/download/v1.0/train_dataset.csv |
+| `val_dataset.csv` | 256,518,192 bytes | `AB76DCB7A5FFFB307E5E649B42256C24C8C101106215FABD018DDFCE7443FB7E` | https://github.com/spedagadi/unplugged-dtm/releases/download/v1.0/val_dataset.csv |
 
 See [TrainData/README.md](TrainData/README.md) for the column layout and the
 paths the scripts expect by default.

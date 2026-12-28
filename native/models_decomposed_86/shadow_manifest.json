@@ -1,0 +1,16 @@
+{
+  "type": "2class",
+  "head": "shadow",
+  "num_class": 2,
+  "feature_count": 86,
+  "feature_variant": "base86",
+  "hi": 0.4,
+  "max_mag": 0.4,
+  "neutral_tau": 0.02,
+  "conf_lo": 0.4,
+  "conf_hi": 0.6,
+  "files": [
+    "shadow_clsBin.plxgb",
+    "shadow_mag.plxgb"
+  ]
+}

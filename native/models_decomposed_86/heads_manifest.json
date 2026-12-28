@@ -1,0 +1,89 @@
+{
+  "feature_contract": {
+    "base_feature_count": 86,
+    "dropped_from_v1": [
+      "top_bar_norm (was idx 85)",
+      "bottom_bar_norm (was idx 86)"
+    ],
+    "layout_description": "Index 0: maxscl; 1: average_maxrgb; 2: fraction_bright_pixels; 3-8: distrib_val_3..8; 9-26: zone_mean_3x3_* + zone_max_3x3_* (18 features); 27-76: zone_mean_5x5_* + zone_max_5x5_* (50 features); 77-84: spline_km_0..7 (8 features); 85: _compression_strength (= 0.5444 / max(maxscl, 1e-6))",
+    "mc_strength_extra": "86: spec_sparsity = maxscl \u00d7 (1 \u2212 fraction_bright_pixels)"
+  },
+  "heads": {
+    "highlight": {
+      "type": "3class",
+      "head": "highlight",
+      "num_class": 3,
+      "feature_count": 86,
+      "feature_variant": "base86",
+      "center": 0.0,
+      "lo": -0.3,
+      "hi": 0.5,
+      "max_crush_mag": 0.3,
+      "max_boost_mag": 0.5,
+      "neutral_tau": 0.02,
+      "conf_threshold": 0.55,
+      "files": [
+        "highlight_cls3_class0.plxgb",
+        "highlight_cls3_class1.plxgb",
+        "highlight_cls3_class2.plxgb",
+        "highlight_mag_crush.plxgb",
+        "highlight_mag_boost.plxgb"
+      ]
+    },
+    "shadow": {
+      "type": "2class",
+      "head": "shadow",
+      "num_class": 2,
+      "feature_count": 86,
+      "feature_variant": "base86",
+      "hi": 0.4,
+      "max_mag": 0.4,
+      "neutral_tau": 0.02,
+      "conf_lo": 0.4,
+      "conf_hi": 0.6,
+      "files": [
+        "shadow_clsBin.plxgb",
+        "shadow_mag.plxgb"
+      ]
+    },
+    "gamma": {
+      "type": "3class",
+      "head": "gamma",
+      "num_class": 3,
+      "feature_count": 86,
+      "feature_variant": "base86",
+      "center": 1.0,
+      "lo": -0.5,
+      "hi": 0.5,
+      "max_crush_mag": 0.5,
+      "max_boost_mag": 0.5,
+      "neutral_tau": 0.02,
+      "conf_threshold": 0.55,
+      "files": [
+        "gamma_cls3_class0.plxgb",
+        "gamma_cls3_class1.plxgb",
+        "gamma_cls3_class2.plxgb",
+        "gamma_mag_crush.plxgb",
+        "gamma_mag_boost.plxgb"
+      ]
+    },
+    "mc_strength": {
+      "type": "2class",
+      "head": "mc_strength",
+      "num_class": 2,
+      "feature_count": 87,
+      "feature_variant": "base86_plus_spec_sparsity",
+      "hi": 0.5,
+      "max_mag": 0.5,
+      "neutral_tau": 0.05,
+      "conf_lo": 0.4,
+      "conf_hi": 0.6,
+      "note": "Caller must pass 86 base features + spec_sparsity as feature index 86",
+      "spec_sparsity_formula": "maxscl \u00d7 (1 \u2212 fraction_bright_pixels)",
+      "files": [
+        "mc_strength_clsBin.plxgb",
+        "mc_strength_mag.plxgb"
+      ]
+    }
+  }
+}

@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Training caches and local scratch
+comparison_cache/
+*.npz
+*.npy
+*.pt
+*.log
+*.tmp

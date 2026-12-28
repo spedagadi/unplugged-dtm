@@ -1,0 +1,21 @@
+{
+  "type": "3class",
+  "head": "highlight",
+  "num_class": 3,
+  "feature_count": 86,
+  "feature_variant": "base86",
+  "center": 0.0,
+  "lo": -0.3,
+  "hi": 0.5,
+  "max_crush_mag": 0.3,
+  "max_boost_mag": 0.5,
+  "neutral_tau": 0.02,
+  "conf_threshold": 0.55,
+  "files": [
+    "highlight_cls3_class0.plxgb",
+    "highlight_cls3_class1.plxgb",
+    "highlight_cls3_class2.plxgb",
+    "highlight_mag_crush.plxgb",
+    "highlight_mag_boost.plxgb"
+  ]
+}

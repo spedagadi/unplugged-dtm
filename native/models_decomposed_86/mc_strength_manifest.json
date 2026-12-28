@@ -1,0 +1,18 @@
+{
+  "type": "2class",
+  "head": "mc_strength",
+  "num_class": 2,
+  "feature_count": 87,
+  "feature_variant": "base86_plus_spec_sparsity",
+  "hi": 0.5,
+  "max_mag": 0.5,
+  "neutral_tau": 0.05,
+  "conf_lo": 0.4,
+  "conf_hi": 0.6,
+  "note": "Caller must pass 86 base features + spec_sparsity as feature index 86",
+  "spec_sparsity_formula": "maxscl \u00d7 (1 \u2212 fraction_bright_pixels)",
+  "files": [
+    "mc_strength_clsBin.plxgb",
+    "mc_strength_mag.plxgb"
+  ]
+}

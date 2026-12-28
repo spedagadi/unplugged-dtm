@@ -1,0 +1,21 @@
+{
+  "type": "3class",
+  "head": "gamma",
+  "num_class": 3,
+  "feature_count": 86,
+  "feature_variant": "base86",
+  "center": 1.0,
+  "lo": -0.5,
+  "hi": 0.5,
+  "max_crush_mag": 0.5,
+  "max_boost_mag": 0.5,
+  "neutral_tau": 0.02,
+  "conf_threshold": 0.55,
+  "files": [
+    "gamma_cls3_class0.plxgb",
+    "gamma_cls3_class1.plxgb",
+    "gamma_cls3_class2.plxgb",
+    "gamma_mag_crush.plxgb",
+    "gamma_mag_boost.plxgb"
+  ]
+}

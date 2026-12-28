@@ -1,7 +1,7 @@
 # Unplugged DTM — learned scene-adaptive tone mapping for HDR10
 
 Companion repository for the whitepaper **"Unplugged dynamic tone mapping: ML
-models whitepaper"** (28 December 2026, Sateesh Pedagadi):
+models whitepaper"** (28 December 2026, fossunplugged@gmail.com):
 [whitepaper.pdf](whitepaper.pdf).
 
 Unplugged maps HDR10 (PQ) video to SDR and low-brightness displays with a fixed
@@ -76,4 +76,4 @@ paths the scripts expect by default.
 The code and trained models in this repository are licensed under
 GPL-3.0-only — see [LICENSE](LICENSE). Third-party credits and adapted-code
 notices are in [THIRD-PARTY.md](THIRD-PARTY.md). The whitepaper is © 2026
-Sateesh Pedagadi.
+fossunplugged@gmail.com.
